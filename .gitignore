@@ -1,0 +1,5 @@
+# Go build outputs
+/bin/
+/dist/
+*.exe
+*.test
