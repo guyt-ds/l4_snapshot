@@ -3,3 +3,30 @@
 /dist/
 *.exe
 *.test
+
+# Local data and extracted datasets
+/data/
+/NODE_EXAMPLE_DATA/
+/node_example_data/
+/l4_snapshots/
+/node_raw_book_diffs_by_block/
+*.zst
+*.tar
+*.tar.*
+
+# Local generated and temporary files
+/out/
+/output/
+/tmp/
+/temp/
+*.tmp
+*.temp
+*.log
+*.swp
+
+# Machine-specific configuration
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
